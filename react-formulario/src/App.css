@@ -1,0 +1,79 @@
+.app-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.btn-agregar {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #8b4caf;
+  color: rgb(245, 238, 255);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-agregar:hover {
+  background: #6b45a0;
+}
+
+.lista-clientes {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-clientes li {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background: #f3f3f3;
+  border-radius: 5px;
+}
+
+.dialog-overlay {
+  background-color: rgba(31, 0, 41, 0.3);
+  position: fixed;
+  inset: 0;
+}
+
+.dialog-content {
+  background: rgb(238, 230, 255);
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 10% auto;
+  position: relative;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formulario input {
+  padding: 0.5rem;
+  border: 1px solid #e7c6ff;
+  border-radius: 6px;
+}
+
+.formulario span {
+  color: rgb(255, 0, 221);
+  font-size: 0.8rem;
+}
+
+.acciones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.btn-cancelar {
+  background: #d40ace;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+}
